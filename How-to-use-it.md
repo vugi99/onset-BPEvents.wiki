@@ -13,4 +13,5 @@ AddEvent("Event", function(arg)
 
 end)
 ```
+* Note : You just need to pak your plugin not the LuaEvents plugin
 * WARNING : the event is NOT called directly when you call this function (example : if you make a button that is destroyed when you press it using blueprints and that the player quickly press it multiple times, the event to destroy it will be called multiple times so you need to check if the button is still valid)
