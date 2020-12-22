@@ -4,7 +4,7 @@
 * Also put the package in your packages folder
 
 ## How to use it
-* To call an event you need to make a function in your blueprint to search for the LuaEvents actor : make something like the "GetLuaEventsActor" function in the LuaEvents_Actor blueprint in the plugin
+* To call an event you need to make a function in your blueprint to search for the LuaEvents actor : make something like the "GetLuaEventsActor" function in the LuaEvents_Actor blueprint in the LuaEvents plugin
 * Then you need to CHECK if the returned value is valid because the package may not be loaded or the Actor may not be spawned (Don't use this function too early)
 * Then when the returned value is valid, you call the function "CallEvent" using the returned value
 * Then just do in lua :
